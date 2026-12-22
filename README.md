@@ -6,9 +6,16 @@
 
 | 模型 | 内容 | Blender 版本 |
 | --- | --- | --- |
+| [松湾湖居](models/lake-loft/) | 带阁楼的雪松木屋，穿过约 20 米草坡可到湖边钓鱼台，湖对岸为山林与雪峰 | 5.1 |
 | [秋林溪畔](models/autumn-creek/) | 根据照片还原的秋林原木小屋、营地与浅溪 | 5.1 |
 | [林间三角屋 · PINE / 02](models/forest-cabin/) | 两层 A 字形林间小屋，含室内、楼梯、阳台、露台及松林 | 5.1 |
 | [大雄家 · 经典动画版](models/nobita-house/) | 两层日式住宅，含院落、室内家具、可拆屋顶和六个查看场景 | 5.1 |
+
+### 松湾湖居
+
+![松湾湖居全景](models/lake-loft/01_湖湾全景.png)
+
+[模型与使用说明](models/lake-loft/) · [下载 .blend 文件](models/lake-loft/松湾湖居.blend) · [钓鱼台](models/lake-loft/03_钓鱼台.png) · [阁楼卧室](models/lake-loft/05_阁楼卧室.png) · [岸线俯瞰](models/lake-loft/06_岸线俯瞰.png)
 
 ### 秋林溪畔
 
